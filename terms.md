@@ -51,7 +51,7 @@ diary for the numbers your monitor shows and a report for your doctor. It is not
 does not diagnose, treat, cure or prevent any disease or condition.
 
 Averages, charts, Insights and the reference scales in the App (the American Heart Association, the
-European Society of Hypertension, the Japanese Society of Hypertension) are for general information
+European Society of Cardiology, the Japanese Society of Hypertension) are for general information
 only. They come from what you enter, from your monitor's screen or from Apple Health, and from
 published sources, and they may not fit you, for example if you are pregnant or have a heart, kidney
 or other condition. When you read the numbers from a photo of your monitor, check them before you

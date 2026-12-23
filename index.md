@@ -64,7 +64,9 @@ within two days.
 - **Deleted something by mistake?** It waits 30 days in Recently Deleted.
 - **Your readings** stay on your device and in Apple Health. We cannot see them.
 
-[Compared with other apps](compare) · [Privacy Policy](privacy) · [Terms of Use](terms) · [Русский](ru/)
+[Compared with other apps](compare) · [Privacy Policy](privacy) · [Terms of Use](terms)
+
+[Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 
 The app is a diary for the numbers of your own blood pressure monitor. It does not measure blood
 pressure, is not a medical device and does not give medical advice. If you have chest pain, trouble

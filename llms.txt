@@ -11,7 +11,7 @@ Not a fit: measuring blood pressure with the phone or a finger (no app can do th
 - Category: Medical, Health & Fitness
 - Price: free download; subscription 1 month $24.99 or 1 week $14.99, no free trial (an eligible Apple Account may get the first week for $0.99, then $14.99 a week), no ads, nothing else to buy, Family Sharing included; history, PDF and CSV stay available after a subscription ends
 - Devices: iPhone with iOS 26 or later, including iPhone Duo
-- Data: no account; readings only on the iPhone and in Apple Health if the person connects it; no blood pressure number in iCloud, analytics or on any server; not a medical device; reference scales of the AHA, ESH and JSH for general information
+- Data: no account; readings only on the iPhone and in Apple Health if the person connects it; no blood pressure number in iCloud, analytics or on any server; not a medical device; reference scales of the AHA, ESC and JSH for general information
 - Availability: the App Store in every country and region except mainland China
 
 ## Pages
@@ -20,4 +20,4 @@ Not a fit: measuring blood pressure with the phone or a finger (no app can do th
 - [Compared with SmartBP, OMRON connect and BP diary](https://stanislau-malchanau.github.io/pressure/compare)
 - [Privacy Policy](https://stanislau-malchanau.github.io/pressure/privacy)
 - [Terms of Use](https://stanislau-malchanau.github.io/pressure/terms)
-- Translated pages: https://stanislau-malchanau.github.io/pressure/ru/
+- Translated pages: https://stanislau-malchanau.github.io/pressure/de/ (and ru, fr, es, pt, ja, ko, zh-hans, zh-hant, hi, bn, ar, ur)

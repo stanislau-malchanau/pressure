@@ -147,7 +147,7 @@ The App is a diary for the numbers of your own blood pressure monitor and a repo
 **The iPhone does not measure blood pressure, and neither does the App.** The App puts no label such as
 "high" or "stage 1" on your readings. The averages are plain arithmetic. The page about how doctors
 read home numbers shows published reference scales (the American Heart Association, the European Society
-of Hypertension, the Japanese Society of Hypertension), and Insights describe what is seen in your
+of Cardiology, the Japanese Society of Hypertension), and Insights describe what is seen in your
 records next to published research; both are general information, not a judgement about you. The App
 is not a medical device, does not diagnose, treat or prevent any condition and does not give medical
 advice. Always talk to a doctor about your blood pressure and your medicines.

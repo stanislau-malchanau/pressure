@@ -9,8 +9,20 @@ plugins:
   - jekyll-sitemap
 exclude:
   - README.md
-# Translations: _layouts/default.html writes each page's lang, _includes/head-custom.html the hreflang
-# links of the pages that exist in every language. The other twelve languages come at stage 12.
+# Translations (stage 12): _layouts/default.html writes each page's lang, _includes/head-custom.html the
+# hreflang links of the pages that exist in every language.
 translations:
   - {dir: ru, lang: ru}
+  - {dir: de, lang: de}
+  - {dir: fr, lang: fr}
+  - {dir: es, lang: es}
+  - {dir: pt, lang: pt}
+  - {dir: ja, lang: ja}
+  - {dir: ko, lang: ko}
+  - {dir: zh-hans, lang: zh-Hans}
+  - {dir: zh-hant, lang: zh-Hant}
+  - {dir: hi, lang: hi}
+  - {dir: bn, lang: bn}
+  - {dir: ar, lang: ar}
+  - {dir: ur, lang: ur}
 translated_pages: ["/", "/privacy.html", "/terms.html"]
