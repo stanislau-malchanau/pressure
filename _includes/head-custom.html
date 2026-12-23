@@ -1,0 +1,20 @@
+{%- comment -%}
+hreflang alternates for the pages that exist in every language of site.translations (the app
+page, the Privacy Policy, the Terms of Use: site.translated_pages), so search engines and the
+assistants that read them pair each translation with the English page. A site without
+translations prints nothing.
+{%- endcomment -%}
+{%- assign rest = page.url -%}
+{%- for t in site.translations -%}
+  {%- assign pre = "/" | append: t.dir | append: "/" -%}
+  {%- assign size = pre | size -%}
+  {%- assign head = page.url | slice: 0, size -%}
+  {%- if head == pre -%}{%- assign rest = page.url | remove_first: pre | prepend: "/" -%}{%- endif -%}
+{%- endfor -%}
+{%- if site.translations and site.translated_pages contains rest %}
+    <link rel="alternate" hreflang="en" href="{{ rest | absolute_url }}">
+    <link rel="alternate" hreflang="x-default" href="{{ rest | absolute_url }}">
+{%- for t in site.translations %}
+    <link rel="alternate" hreflang="{{ t.lang }}" href="{{ "/" | append: t.dir | append: rest | absolute_url }}">
+{%- endfor %}
+{%- endif %}

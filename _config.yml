@@ -1,0 +1,16 @@
+# GitHub Pages settings of the blood pressure diary's site (stanislau-malchanau/pressure).
+# jekyll-sitemap is built into GitHub Pages: it writes /pressure/sitemap.xml with every page,
+# which scripts/geo/indexnow.py and Search Console read (factory/templates/site/README.md, item 5).
+title: "Blood Pressure Diary & Report"
+description: "A blood pressure diary for your home cuff: two readings morning and evening, 7-day averages and a PDF for your doctor, everything in Apple Health too, no ads and no account."
+url: "https://stanislau-malchanau.github.io"
+baseurl: "/pressure"
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
+# Translations: _layouts/default.html writes each page's lang, _includes/head-custom.html the hreflang
+# links of the pages that exist in every language. The other twelve languages come at stage 12.
+translations:
+  - {dir: ru, lang: ru}
+translated_pages: ["/", "/privacy.html", "/terms.html"]
