@@ -7,7 +7,7 @@ lang: pt
 
 *Esta é uma tradução. Se ela divergir da [versão em inglês](../privacy), prevalece a versão em inglês.*
 
-Data de vigência: 2026-12-23
+Data de vigência: 2026-12-24
 
 Esta política explica como o Blood Pressure Diary & Report (exibido como “Minha Pressão” na Tela de Início, o “App”), criado por Stanislau Malchanau (“nós”), trata as suas informações. Em resumo: **não coletamos, não vendemos e não compartilhamos seus dados pessoais. Suas medições ficam no seu iPhone e no app Saúde da Apple, se você o conectar. Nenhum número de pressão arterial ou de pulso é enviado a nós, ao nosso serviço de estatísticas ou a qualquer outra pessoa. O App não mede a pressão arterial, não é um dispositivo médico e não dá orientação médica.**
 
@@ -46,6 +46,8 @@ Se você tiver iniciado a sessão no iCloud, o App pode sincronizar aqueles dos 
 Os lembretes para medir são programados no seu iPhone, e somente se você permitir notificações. Eles não contêm números. Os widgets leem os dados do App no seu aparelho; na Tela Bloqueada, eles ocultam os números até que o iPhone seja desbloqueado.
 
 Se você ativar a Atividade ao Vivo para as manhãs e as noites do seu plano de medição, ela aparece na Tela Bloqueada nesse horário mesmo quando o App não está aberto. Para isso, o App envia ao nosso pequeno servidor de retransmissão o token push da Apple para iniciar a Atividade ao Vivo, os horários que você escolheu e o seu fuso horário. Não são enviados pressão arterial, pulso, nome, e-mail, conta nem identificador do aparelho. Nesse horário, o servidor pede ao serviço de notificações push da Apple que inicie a Atividade ao Vivo no seu iPhone. O servidor guarda o token e os horários somente enquanto essa Atividade ao Vivo está ativada e os apaga quando você a desativa. O servidor funciona no Cloudflare Workers; como qualquer serviço de internet, a Cloudflare vê o endereço IP de uma solicitação ao entregá-la e pode manter registros técnicos por pouco tempo, para segurança e confiabilidade, conforme a própria política de privacidade (https://www.cloudflare.com/privacypolicy/); nós não armazenamos esse endereço. Se você desativar as Atividades ao Vivo do App nos Ajustes do iOS, nada é enviado.
+
+Se você sair do App durante a pausa entre duas medições, uma contagem regressiva continua na Tela Bloqueada. Para atualizá-la e tirá-la na hora certa, o App envia ao mesmo servidor o token push dessa contagem, a frase da girafa e a hora em que ela termina; o servidor os apaga logo depois. Os números que você acabou de anotar não saem do seu iPhone. Desativar os lembretes no App desativa as duas Atividades ao Vivo.
 
 ## 5. Compras
 

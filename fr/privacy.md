@@ -7,7 +7,7 @@ lang: fr
 
 *Ceci est une traduction. En cas de divergence avec la [version anglaise](../privacy), la version anglaise prévaut.*
 
-Date d’entrée en vigueur : 2026-12-23
+Date d’entrée en vigueur : 2026-12-24
 
 Cette politique explique comment Blood Pressure Diary & Report (affichée « Ma Tension » sur votre écran d’accueil, l’« App »), créée par Stanislau Malchanau (« nous »), traite vos informations. En bref : **nous ne collectons, ne vendons ni ne partageons vos données personnelles. Vos mesures restent sur votre iPhone, et dans l’app Santé d’Apple si vous la connectez. Aucun chiffre de tension ou de pouls n’est jamais envoyé, ni à nous, ni à nos statistiques, ni à qui que ce soit d’autre. L’App ne mesure pas la tension, n’est pas un dispositif médical et ne donne pas de conseils médicaux.**
 
@@ -46,6 +46,8 @@ Si votre iPhone est connecté à iCloud, l’App peut synchroniser ceux de ses r
 Les rappels de mesure sont programmés sur votre iPhone, et seulement si vous autorisez les notifications. Ils ne contiennent aucun chiffre. Les widgets lisent les données de l’App sur votre appareil ; sur l’écran verrouillé, ils masquent les chiffres jusqu’au déverrouillage de l’iPhone.
 
 Si vous activez l’Activité en direct pour les matins et les soirs de votre plan de mesure, elle apparaît sur votre écran verrouillé à ces moments-là, même lorsque l’App n’est pas ouverte. Pour cela, l’App envoie à notre petit serveur relais le jeton push d’Apple qui permet de lancer l’Activité en direct, les heures que vous avez choisies et votre fuseau horaire. Aucune tension, aucun pouls, aucun nom, aucune adresse e-mail, aucun compte ni aucun identifiant d’appareil n’est envoyé. À l’heure dite, le serveur demande au service push d’Apple de lancer l’Activité en direct sur votre iPhone. Le serveur ne conserve le jeton et les horaires que tant que cette Activité en direct est activée, et les supprime lorsque vous la désactivez. Le serveur fonctionne sur Cloudflare Workers ; comme tout service internet, Cloudflare voit l’adresse IP d’une requête pendant qu’il la transmet et peut conserver pour une courte durée des journaux techniques à des fins de sécurité et de fiabilité, selon sa propre politique de confidentialité (https://www.cloudflare.com/privacypolicy/) ; nous ne conservons pas cette adresse. Si vous désactivez les Activités en direct de l’App dans Réglages iOS, rien n’est envoyé.
+
+Si vous quittez l’App pendant la pause entre deux mesures, un compte à rebours reste sur votre écran verrouillé. Pour le mettre à jour et le retirer à temps, l’App envoie au même serveur le jeton push de ce compte à rebours, la phrase de la girafe et l’heure de fin ; le serveur les supprime aussitôt après. Les chiffres que vous venez de noter ne quittent pas votre iPhone. Désactiver les rappels dans l’App désactive les deux Activités en direct.
 
 ## 5. Achats
 

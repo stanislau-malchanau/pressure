@@ -7,7 +7,7 @@ lang: es
 
 *Esta es una traducción. Si difiere de la [versión en inglés](../privacy), prevalece la versión en inglés.*
 
-Fecha de entrada en vigor: 2026-12-23
+Fecha de entrada en vigor: 2026-12-24
 
 Esta política explica cómo Blood Pressure Diary & Report (que aparece como «Mi Presión» en tu pantalla de inicio, la «App»), creada por Stanislau Malchanau («nosotros»), trata tu información. En resumen: **no recopilamos, no vendemos ni compartimos tus datos personales. Tus mediciones se quedan en tu iPhone, y en la app Salud de Apple si la conectas. Ningún número de presión arterial o de pulso se nos envía jamás a nosotros, a nuestro servicio de análisis ni a nadie más. La App no mide la presión arterial, no es un dispositivo médico y no da consejos médicos.**
 
@@ -46,6 +46,8 @@ Si has iniciado sesión en iCloud, la App puede sincronizar aquellos de sus ajus
 Los recordatorios para medir se programan en tu iPhone, y solo si permites las notificaciones. No contienen números. Los widgets leen los datos de la App en tu dispositivo; en la pantalla bloqueada ocultan los números hasta que se desbloquea el iPhone.
 
 Si activas la Actividad en vivo para las mañanas y las noches de tu plan de medición, aparece en la pantalla bloqueada a esa hora aunque la App no esté abierta. Para ello, la App envía a nuestro pequeño servidor de retransmisión el token push de Apple para iniciar la Actividad en vivo, las horas que elegiste y tu zona horaria. No se envía la presión arterial, el pulso, el nombre, el correo, la cuenta ni ningún identificador del dispositivo. A esa hora, el servidor pide al servicio push de Apple que inicie la Actividad en vivo en tu iPhone. El servidor conserva el token y el horario solo mientras esta Actividad en vivo está activada y los elimina cuando la desactivas. El servidor funciona en Cloudflare Workers; como cualquier servicio de internet, Cloudflare ve la dirección IP de una solicitud mientras la entrega y puede conservar por poco tiempo registros técnicos por seguridad y fiabilidad, conforme a su propia política de privacidad (https://www.cloudflare.com/privacypolicy/); nosotros no guardamos esa dirección. Si desactivas las Actividades en vivo de la App en los ajustes de iOS, no se envía nada.
+
+Si sales de la App durante la pausa entre dos mediciones, una cuenta atrás se queda en la pantalla bloqueada. Para actualizarla y quitarla a tiempo, la App envía al mismo servidor el token push de esa cuenta atrás, la frase de la jirafa y la hora en que termina; el servidor los elimina justo después. Los números que acabas de anotar no salen de tu iPhone. Si desactivas los recordatorios en la App, se desactivan las dos Actividades en vivo.
 
 ## 5. Compras
 

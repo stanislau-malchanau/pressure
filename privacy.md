@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Blood Pressure Diary & Report Privacy Policy
 
-Effective date: 2026-12-23
+Effective date: 2026-12-24
 
 This policy explains how Blood Pressure Diary & Report (shown as "BP Diary" on your Home Screen,
 the "App"), made by Stanislau Malchanau ("we", "us"), handles your information. Short version:
@@ -83,6 +83,11 @@ server runs on Cloudflare Workers; like any internet service, Cloudflare sees th
 request while delivering it and may keep short-lived technical logs for security and reliability
 under its own privacy policy (https://www.cloudflare.com/privacypolicy/); we do not store that
 address. If you turn Live Activities off for the App in iOS Settings, nothing is sent.
+
+When you leave the App during the pause between two readings, a countdown stays on your Lock Screen. To
+update it and take it away in time, the App sends the same server the push token of that countdown, the giraffe's
+line and the time it ends; the server deletes them right after. The numbers you have just recorded
+never leave your iPhone. Turning reminders off in the App turns both Live Activities off.
 
 ## 5. Purchases
 

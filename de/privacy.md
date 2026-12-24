@@ -7,7 +7,7 @@ lang: de
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](../privacy) ab, ist die englische Fassung maßgeblich.*
 
-Gültig ab: 2026-12-23
+Gültig ab: 2026-12-24
 
 Diese Erklärung beschreibt, wie Blood Pressure Diary & Report (auf deinem Home-Bildschirm „Blutdruckpass“, die „App“), entwickelt von Stanislau Malchanau („wir“, „uns“), mit deinen Informationen umgeht. Kurz gesagt: **Wir erheben, verkaufen oder teilen deine personenbezogenen Daten nicht. Deine Messungen bleiben auf deinem iPhone und in Apple Health, wenn du es verbindest. Kein Blutdruck- oder Pulswert wird jemals an uns, an unsere Nutzungsanalyse oder an sonst jemanden gesendet. Die App misst keinen Blutdruck, ist kein Medizinprodukt und gibt keine medizinische Beratung.**
 
@@ -46,6 +46,8 @@ Wenn du bei iCloud angemeldet bist, kann die App diejenigen ihrer Einstellungen,
 Erinnerungen ans Messen werden auf deinem iPhone geplant, und nur, wenn du Mitteilungen erlaubst. Sie enthalten keine Werte. Widgets lesen die Daten der App auf deinem Gerät; auf dem Sperrbildschirm blenden sie Werte aus, bis das iPhone entsperrt ist.
 
 Wenn du die Live-Aktivität für die Morgen und Abende deines Messplans einschaltest, erscheint sie zu dieser Zeit auf deinem Sperrbildschirm, auch wenn die App nicht läuft. Dafür sendet die App unserem kleinen Relay-Server das Push-Token von Apple zum Starten der Live-Aktivität, die von dir gewählten Uhrzeiten und deine Zeitzone. Es werden kein Blutdruck, kein Puls, kein Name, keine E-Mail-Adresse, kein Account und keine Gerätekennung gesendet. Zu dieser Zeit bittet der Server den Push-Dienst von Apple, die Live-Aktivität auf deinem iPhone zu starten. Der Server bewahrt das Token und den Zeitplan nur auf, solange diese Live-Aktivität eingeschaltet ist, und löscht beides, wenn du sie ausschaltest. Der Server läuft auf Cloudflare Workers; wie jeder Internetdienst sieht Cloudflare die IP-Adresse einer Anfrage, während es sie zustellt, und kann gemäß seiner eigenen Datenschutzrichtlinie (https://www.cloudflare.com/privacypolicy/) kurzlebige technische Protokolle für Sicherheit und Zuverlässigkeit aufbewahren; wir speichern diese Adresse nicht. Wenn du Live-Aktivitäten für die App in den iOS-Einstellungen ausschaltest, wird nichts gesendet.
+
+Wenn du die App während der Pause zwischen zwei Messungen verlässt, bleibt ein Countdown auf deinem Sperrbildschirm. Damit er rechtzeitig umspringt und wieder verschwindet, sendet die App demselben Server das Push-Token dieses Countdowns, den Satz der Giraffe und die Endzeit; der Server löscht sie direkt danach. Die Werte, die du gerade eingetragen hast, verlassen dein iPhone nicht. Wenn du die Erinnerungen in der App ausschaltest, sind beide Live-Aktivitäten aus.
 
 ## 5. Käufe
 
