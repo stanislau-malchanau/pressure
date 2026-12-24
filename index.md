@@ -66,7 +66,7 @@ within two days.
 
 More answers: [7-day home blood pressure log](blood-pressure-log-7-days) · [Blood pressure diary for your doctor, with a PDF](blood-pressure-diary-pdf-for-doctor) · [Does an app measure blood pressure?](does-an-app-measure-blood-pressure)
 
-[Compared with other apps](compare) · [Press kit](press) · [Privacy Policy](privacy) · [Terms of Use](terms)
+[Compared with other apps](compare) · [Where the health facts come from](sources) · [Press kit](press) · [Privacy Policy](privacy) · [Terms of Use](terms)
 
 [Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 

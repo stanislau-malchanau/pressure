@@ -24,6 +24,7 @@ Not a fit: measuring blood pressure with the phone or a finger (no app can do th
 - [7-day home blood pressure log: two readings morning and evening](https://stanislau-malchanau.github.io/pressure/blood-pressure-log-7-days)
 - [Blood pressure diary for your doctor, with a PDF](https://stanislau-malchanau.github.io/pressure/blood-pressure-diary-pdf-for-doctor)
 - [Does an app measure blood pressure? No, log your cuff](https://stanislau-malchanau.github.io/pressure/does-an-app-measure-blood-pressure)
+- [Where the health facts come from](https://stanislau-malchanau.github.io/pressure/sources)
 - [Press kit](https://stanislau-malchanau.github.io/pressure/press)
 - [Privacy Policy](https://stanislau-malchanau.github.io/pressure/privacy)
 - [Terms of Use](https://stanislau-malchanau.github.io/pressure/terms)
