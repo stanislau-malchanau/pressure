@@ -1,15 +1,15 @@
 ---
-title: "Blood Pressure Diary & Report: Blutdrucktagebuch"
+title: "Blutdruck Tagebuch Mit Bericht (Blutdruckpass)"
 description: "Ein Blutdrucktagebuch für dein Messgerät zu Hause: morgens und abends je zwei Messungen, Mittelwerte über 7 Tage und ein PDF für den Arzt, alles auch in Apple Health, ohne Werbung und ohne Konto."
 lang: de
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# Blood Pressure Diary & Report: Blutdrucktagebuch
+# Blutdruck Tagebuch Mit Bericht
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](../) ab, ist die englische Fassung maßgeblich.*
 
-**Blood Pressure Diary & Report (auf deinem Home-Bildschirm „Blutdruckpass“) ist ein Blutdrucktagebuch für dein Messgerät zu Hause: zwei Messungen am Morgen und zwei am Abend, wie Ärzte es wünschen, Mittelwerte und ein PDF für den Arzt, jede Messung auch in Apple Health, ohne Werbung, ohne Konto und ohne Panikmache, und mit jeder Messung wächst die Welt einer komischen Giraffe. Die App misst keinen Blutdruck: Du misst mit deinem eigenen Messgerät, und das Tagebuch bewahrt die Werte auf. Gib sie ein, richte die Kamera auf das Display des Messgeräts oder lass sie aus der App deines Messgeräts über Apple Health kommen. Funktioniert offline. Gemacht für das iPhone, auch für das iPhone Duo. Der Download ist kostenlos, das Tagebuch öffnet sich mit einem Abo.**
+**Blutdruck Tagebuch Mit Bericht (auf deinem Home-Bildschirm „Blutdruckpass“) ist ein Blutdrucktagebuch für dein Messgerät zu Hause: zwei Messungen am Morgen und zwei am Abend, wie Ärzte es wünschen, Mittelwerte und ein PDF für den Arzt, jede Messung auch in Apple Health, ohne Werbung, ohne Konto und ohne Panikmache, und mit jeder Messung wächst die Welt einer komischen Giraffe. Die App misst keinen Blutdruck: Du misst mit deinem eigenen Messgerät, und das Tagebuch bewahrt die Werte auf. Gib sie ein, richte die Kamera auf das Display des Messgeräts oder lass sie aus der App deines Messgeräts über Apple Health kommen. Funktioniert offline. Gemacht für das iPhone, auch für das iPhone Duo. Der Download ist kostenlos, das Tagebuch öffnet sich mit einem Abo.**
 
 Die App wird gerade für den App Store vorbereitet.
 
@@ -69,8 +69,8 @@ Die App ist ein Tagebuch für die Werte deines eigenen Blutdruckmessgeräts. Sie
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Blood Pressure Diary & Report",
-  "alternateName": "Blutdruckpass",
+  "name": "Blutdruck Tagebuch Mit Bericht",
+  "alternateName": ["Blutdruckpass", "Blood Pressure Diary & Report"],
   "description": "Ein Blutdrucktagebuch für dein Messgerät zu Hause: morgens und abends je zwei Messungen, Mittelwerte über 7 Tage und ein PDF für den Arzt, alles auch in Apple Health, ohne Werbung und ohne Konto.",
   "url": "https://stanislau-malchanau.github.io/pressure/de/",
   "operatingSystem": "iOS 26",

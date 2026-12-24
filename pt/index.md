@@ -1,13 +1,13 @@
 ---
-title: "Blood Pressure Diary & Report: diário de pressão arterial"
+title: "Diário De Pressão Arterial PDF (Minha Pressão)"
 description: "Um diário de pressão arterial para o seu medidor de casa: duas medições de manhã e duas à noite, médias de 7 dias e um PDF para o médico, tudo também no app Saúde da Apple, sem anúncios e sem conta."
 lang: pt
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# Blood Pressure Diary & Report: diário de pressão arterial
+# Diário De Pressão Arterial PDF
 
-**Blood Pressure Diary & Report (Minha Pressão na Tela de Início) é um diário de pressão arterial para o seu medidor de casa: duas medições de manhã e duas à noite, como os médicos pedem, médias e um PDF para o médico, todas as medições também no app Saúde da Apple, sem anúncios, sem conta e sem rótulos que assustam, e cada medição faz crescer o mundo de uma girafa engraçada. Ele não mede a pressão arterial: você mede com o seu próprio medidor, e o diário guarda os números. Digite, aponte a câmera para a tela do medidor ou deixe o app do medidor trazer tudo pelo app Saúde. Funciona sem internet. Feito para iPhone, inclusive o iPhone Duo. Baixar é grátis; o diário abre com uma assinatura.**
+**Diário De Pressão Arterial PDF (Minha Pressão na Tela de Início) é um diário de pressão arterial para o seu medidor de casa: duas medições de manhã e duas à noite, como os médicos pedem, médias e um PDF para o médico, todas as medições também no app Saúde da Apple, sem anúncios, sem conta e sem rótulos que assustam, e cada medição faz crescer o mundo de uma girafa engraçada. Ele não mede a pressão arterial: você mede com o seu próprio medidor, e o diário guarda os números. Digite, aponte a câmera para a tela do medidor ou deixe o app do medidor trazer tudo pelo app Saúde. Funciona sem internet. Feito para iPhone, inclusive o iPhone Duo. Baixar é grátis; o diário abre com uma assinatura.**
 
 O app está sendo preparado para a App Store.
 
@@ -67,8 +67,8 @@ O app é um diário para os números do seu próprio medidor de pressão. Ele n�
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Blood Pressure Diary & Report",
-  "alternateName": "Minha Pressão",
+  "name": "Diário De Pressão Arterial PDF",
+  "alternateName": ["Minha Pressão", "Blood Pressure Diary & Report"],
   "description": "Um diário de pressão arterial para o seu medidor de casa: duas medições de manhã e duas à noite, médias de 7 dias e um PDF para o médico, tudo também no app Saúde da Apple, sem anúncios e sem conta.",
   "url": "https://stanislau-malchanau.github.io/pressure/pt/",
   "operatingSystem": "iOS 26",

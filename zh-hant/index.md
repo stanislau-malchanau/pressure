@@ -1,13 +1,13 @@
 ---
-title: "Blood Pressure Diary & Report：血壓日記"
+title: "血壓記錄：722 早晚血壓日記（血壓日記）"
 description: "搭配居家血壓計使用的血壓日記：早晚各量兩次，算出 7 天平均，產生給醫師的 PDF，所有記錄也存進 Apple「健康」，沒有廣告，不用註冊帳號。"
 lang: zh-Hant
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# Blood Pressure Diary & Report：血壓日記
+# 血壓記錄：722 早晚血壓日記
 
-**Blood Pressure Diary & Report（主畫面上顯示為「血壓日記」）是搭配居家血壓計使用的血壓日記：依照醫師要求的方式，早上量兩次、晚上量兩次，算出平均，產生給醫師的 PDF，每次量測也會存進 Apple「健康」。沒有廣告、不用註冊帳號，也沒有嚇人的標籤，而且你每量一次，長頸鹿的趣味世界就會長大一點。它不會量血壓：你用自己的血壓計量，日記負責保存數字。你可以自己輸入、用相機對準血壓計的螢幕，或讓血壓計的 App 經由 Apple「健康」傳進來。離線也能使用。專為 iPhone 設計，包括 iPhone Duo。可免費下載，訂閱後即可使用日記。**
+**血壓記錄：722 早晚血壓日記（主畫面上顯示為「血壓日記」）是搭配居家血壓計使用的血壓日記：依照醫師要求的方式，早上量兩次、晚上量兩次，算出平均，產生給醫師的 PDF，每次量測也會存進 Apple「健康」。沒有廣告、不用註冊帳號，也沒有嚇人的標籤，而且你每量一次，長頸鹿的趣味世界就會長大一點。它不會量血壓：你用自己的血壓計量，日記負責保存數字。你可以自己輸入、用相機對準血壓計的螢幕，或讓血壓計的 App 經由 Apple「健康」傳進來。離線也能使用。專為 iPhone 設計，包括 iPhone Duo。可免費下載，訂閱後即可使用日記。**
 
 這個 App 正在準備於 App Store 上架。
 
@@ -67,8 +67,8 @@ last_modified_at: 2026-12-23
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Blood Pressure Diary & Report",
-  "alternateName": "血壓日記",
+  "name": "血壓記錄：722 早晚血壓日記",
+  "alternateName": ["血壓日記", "Blood Pressure Diary & Report"],
   "description": "搭配居家血壓計使用的血壓日記：早晚各量兩次，算出 7 天平均，產生給醫師的 PDF，所有記錄也存進 Apple「健康」，沒有廣告，不用註冊帳號。",
   "url": "https://stanislau-malchanau.github.io/pressure/zh-hant/",
   "operatingSystem": "iOS 26",

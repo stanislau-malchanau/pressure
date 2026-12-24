@@ -1,13 +1,13 @@
 ---
-title: "Blood Pressure Diary & Report : carnet de tension"
+title: "Journal Tension Artérielle PDF (Ma Tension)"
 description: "Un carnet de tension pour votre tensiomètre à la maison : deux mesures matin et soir, moyennes sur 7 jours et PDF pour votre médecin, tout aussi dans l’app Santé d’Apple, sans publicité ni compte."
 lang: fr
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# Blood Pressure Diary & Report : carnet de tension
+# Journal Tension Artérielle PDF
 
-**Blood Pressure Diary & Report (Ma Tension sur votre écran d’accueil) est un carnet de tension pour votre tensiomètre à la maison : deux mesures le matin et deux le soir, comme le demandent les médecins, les moyennes et un PDF pour votre médecin, chaque mesure aussi dans l’app Santé d’Apple, sans publicité, sans compte et sans mots alarmants, et chaque mesure fait grandir le drôle de monde d’une girafe. L’app ne mesure pas la tension : vous mesurez avec votre propre tensiomètre à brassard, et le carnet garde les chiffres. Tapez-les, visez l’écran du tensiomètre avec l’appareil photo ou laissez l’app du tensiomètre les transmettre par Santé. Fonctionne sans connexion. Conçu pour l’iPhone, y compris l’iPhone Duo. Le téléchargement est gratuit ; le carnet s’ouvre avec un abonnement.**
+**Journal Tension Artérielle PDF (Ma Tension sur votre écran d’accueil) est un carnet de tension pour votre tensiomètre à la maison : deux mesures le matin et deux le soir, comme le demandent les médecins, les moyennes et un PDF pour votre médecin, chaque mesure aussi dans l’app Santé d’Apple, sans publicité, sans compte et sans mots alarmants, et chaque mesure fait grandir le drôle de monde d’une girafe. L’app ne mesure pas la tension : vous mesurez avec votre propre tensiomètre à brassard, et le carnet garde les chiffres. Tapez-les, visez l’écran du tensiomètre avec l’appareil photo ou laissez l’app du tensiomètre les transmettre par Santé. Fonctionne sans connexion. Conçu pour l’iPhone, y compris l’iPhone Duo. Le téléchargement est gratuit ; le carnet s’ouvre avec un abonnement.**
 
 L’app est en préparation pour l’App Store.
 
@@ -75,8 +75,8 @@ n’est pas un dispositif médical et ne donne pas de conseils médicaux. En cas
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Blood Pressure Diary & Report",
-  "alternateName": "Ma Tension",
+  "name": "Journal Tension Artérielle PDF",
+  "alternateName": ["Ma Tension", "Blood Pressure Diary & Report"],
   "description": "Un carnet de tension pour votre tensiomètre à la maison : deux mesures matin et soir, moyennes sur 7 jours et PDF pour votre médecin, tout aussi dans l’app Santé d’Apple, sans publicité ni compte.",
   "url": "https://stanislau-malchanau.github.io/pressure/fr/",
   "operatingSystem": "iOS 26",

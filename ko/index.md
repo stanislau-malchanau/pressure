@@ -1,13 +1,13 @@
 ---
-title: "Blood Pressure Diary & Report: 혈압 다이어리"
+title: "혈압다이어리: 혈압 기록과 리포트 (혈압다이어리)"
 description: "집에서 쓰는 혈압계를 위한 혈압 다이어리: 아침저녁으로 두 번씩 측정, 7일 평균, 진료용 PDF. 모든 기록을 Apple 건강 앱에도 저장하고, 광고와 회원 가입이 없어요."
 lang: ko
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# Blood Pressure Diary & Report: 혈압 다이어리
+# 혈압다이어리: 혈압 기록과 리포트
 
-**Blood Pressure Diary & Report(홈 화면 이름은 혈압다이어리)는 집에서 쓰는 혈압계를 위한 혈압 다이어리예요. 의사들이 권하는 대로 아침에 두 번, 저녁에 두 번 재서 기록하면 평균과 진료용 PDF가 만들어지고, 모든 측정이 Apple 건강 앱에도 저장돼요. 광고도, 회원 가입도, 겁주는 평가도 없고, 잴 때마다 우스꽝스러운 기린의 세계가 자라요. 이 앱은 혈압을 재지 않아요. 측정은 내 커프 혈압계로 하고, 다이어리는 숫자를 보관해요. 숫자를 직접 입력하거나, 카메라로 혈압계 화면을 비추거나, 혈압계 앱의 측정을 Apple 건강 앱을 통해 받아 보세요. 인터넷 없이도 작동해요. iPhone Duo를 포함한 iPhone용 앱이에요. 다운로드는 무료이고, 구독하면 다이어리가 열려요.**
+**혈압다이어리: 혈압 기록과 리포트(홈 화면 이름은 혈압다이어리)는 집에서 쓰는 혈압계를 위한 혈압 다이어리예요. 의사들이 권하는 대로 아침에 두 번, 저녁에 두 번 재서 기록하면 평균과 진료용 PDF가 만들어지고, 모든 측정이 Apple 건강 앱에도 저장돼요. 광고도, 회원 가입도, 겁주는 평가도 없고, 잴 때마다 우스꽝스러운 기린의 세계가 자라요. 이 앱은 혈압을 재지 않아요. 측정은 내 커프 혈압계로 하고, 다이어리는 숫자를 보관해요. 숫자를 직접 입력하거나, 카메라로 혈압계 화면을 비추거나, 혈압계 앱의 측정을 Apple 건강 앱을 통해 받아 보세요. 인터넷 없이도 작동해요. iPhone Duo를 포함한 iPhone용 앱이에요. 다운로드는 무료이고, 구독하면 다이어리가 열려요.**
 
 App Store 출시를 준비하고 있어요.
 
@@ -71,8 +71,8 @@ App Store 출시를 준비하고 있어요.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Blood Pressure Diary & Report",
-  "alternateName": "혈압다이어리",
+  "name": "혈압다이어리: 혈압 기록과 리포트",
+  "alternateName": ["혈압다이어리", "Blood Pressure Diary & Report"],
   "description": "집에서 쓰는 혈압계를 위한 혈압 다이어리: 아침저녁으로 두 번씩 측정, 7일 평균, 진료용 PDF. 모든 기록을 Apple 건강 앱에도 저장하고, 광고와 회원 가입이 없어요.",
   "url": "https://stanislau-malchanau.github.io/pressure/ko/",
   "operatingSystem": "iOS 26",

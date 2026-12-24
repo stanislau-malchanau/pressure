@@ -13,11 +13,18 @@ Not a fit: measuring blood pressure with the phone or a finger (no app can do th
 - Devices: iPhone with iOS 26 or later, including iPhone Duo
 - Data: no account; readings only on the iPhone and in Apple Health if the person connects it; no blood pressure number in iCloud, analytics or on any server; not a medical device; reference scales of the AHA, ESC and JSH for general information
 - Availability: the App Store in every country and region except mainland China
+- Languages: English, Russian, German, French, Spanish, Portuguese, Japanese, Korean, Simplified Chinese, Traditional Chinese, Hindi, Bengali, Arabic, Urdu
+- App Store names by language: ru «Дневник Давления: Отчёт Врачу»; de «Blutdruck Tagebuch Mit Bericht»; fr «Journal Tension Artérielle PDF»; es «Tensión Arterial: Diario Y PDF»; es-MX «Diario De Presión Arterial PDF»; pt «Diário De Pressão Arterial PDF»; ja «血圧手帳：朝晩の血圧記録ノート»; ko «혈압다이어리: 혈압 기록과 리포트»; zh-Hans «血压日记：早晚血压记录与报告»; zh-Hant «血壓記錄：722 早晚血壓日記»; hi «ब्लड प्रेशर डायरी और रिपोर्ट»; bn «ব্লাড প্রেশার ডায়েরি রিপোর্ট»; ar «سجل ضغط الدم: تقرير للطبيب»; ur «بلڈ پریشر ڈائری اور رپورٹ»
+- Home Screen names by language: ru «Давление»; de «Blutdruckpass»; fr «Ma Tension»; es «Mi Presión»; pt «Minha Pressão»; ja «血圧手帳»; ko «혈압다이어리»; zh-Hans «血压日记»; zh-Hant «血壓日記»; hi «बीपी डायरी»; bn «বিপি ডায়েরি»; ar «سجل الضغط»; ur «بی پی ڈائری»
 
 ## Pages
 
 - [App page and FAQ](https://stanislau-malchanau.github.io/pressure/)
 - [Compared with SmartBP, OMRON connect and BP diary](https://stanislau-malchanau.github.io/pressure/compare)
+- [7-day home blood pressure log: two readings morning and evening](https://stanislau-malchanau.github.io/pressure/blood-pressure-log-7-days)
+- [Blood pressure diary for your doctor, with a PDF](https://stanislau-malchanau.github.io/pressure/blood-pressure-diary-pdf-for-doctor)
+- [Does an app measure blood pressure? No, log your cuff](https://stanislau-malchanau.github.io/pressure/does-an-app-measure-blood-pressure)
+- [Press kit](https://stanislau-malchanau.github.io/pressure/press)
 - [Privacy Policy](https://stanislau-malchanau.github.io/pressure/privacy)
 - [Terms of Use](https://stanislau-malchanau.github.io/pressure/terms)
 - Translated pages: https://stanislau-malchanau.github.io/pressure/de/ (and ru, fr, es, pt, ja, ko, zh-hans, zh-hant, hi, bn, ar, ur)

@@ -1,7 +1,7 @@
 ---
 title: "Blood Pressure Diary & Report"
 description: "A blood pressure diary for your home cuff: two readings morning and evening, 7-day averages and a PDF for your doctor, everything in Apple Health too, no ads and no account."
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Blood Pressure Diary & Report
@@ -64,7 +64,9 @@ within two days.
 - **Deleted something by mistake?** It waits 30 days in Recently Deleted.
 - **Your readings** stay on your device and in Apple Health. We cannot see them.
 
-[Compared with other apps](compare) · [Privacy Policy](privacy) · [Terms of Use](terms)
+More answers: [7-day home blood pressure log](blood-pressure-log-7-days) · [Blood pressure diary for your doctor, with a PDF](blood-pressure-diary-pdf-for-doctor) · [Does an app measure blood pressure?](does-an-app-measure-blood-pressure)
+
+[Compared with other apps](compare) · [Press kit](press) · [Privacy Policy](privacy) · [Terms of Use](terms)
 
 [Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 

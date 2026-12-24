@@ -1,13 +1,13 @@
 ---
-title: "Blood Pressure Diary & Report: diario de presión arterial"
+title: "Tensión Arterial: Diario Y PDF (Mi Presión)"
 description: "Diario de presión arterial para tu tensiómetro de casa: dos mediciones por la mañana y por la noche, promedios de 7 días y un PDF para tu médico, todo también en Salud de Apple, sin anuncios ni cuenta."
 lang: es
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# Blood Pressure Diary & Report: diario de presión arterial
+# Tensión Arterial: Diario Y PDF
 
-**Blood Pressure Diary & Report («Mi Presión» en tu pantalla de inicio) es un diario de presión arterial para tu tensiómetro de casa: dos mediciones por la mañana y dos por la noche, como piden los médicos, promedios y un PDF para tu médico, cada medición también en la app Salud de Apple, sin anuncios, sin cuenta y sin etiquetas que asustan, y con cada medición crece el divertido mundo de una jirafa. No mide la presión arterial: tú mides con tu propio tensiómetro y el diario guarda los números. Escríbelos, apunta la cámara a la pantalla del tensiómetro o deja que la app del tensiómetro los traiga a través de Salud. Funciona sin conexión. Hecho para iPhone, incluido el iPhone Duo. La descarga es gratis; el diario se abre con una suscripción.**
+**Tensión Arterial: Diario Y PDF («Mi Presión» en tu pantalla de inicio) es un diario de presión arterial para tu tensiómetro de casa: dos mediciones por la mañana y dos por la noche, como piden los médicos, promedios y un PDF para tu médico, cada medición también en la app Salud de Apple, sin anuncios, sin cuenta y sin etiquetas que asustan, y con cada medición crece el divertido mundo de una jirafa. No mide la presión arterial: tú mides con tu propio tensiómetro y el diario guarda los números. Escríbelos, apunta la cámara a la pantalla del tensiómetro o deja que la app del tensiómetro los traiga a través de Salud. Funciona sin conexión. Hecho para iPhone, incluido el iPhone Duo. La descarga es gratis; el diario se abre con una suscripción.**
 
 La app se está preparando para el App Store.
 
@@ -75,8 +75,8 @@ hablar, llama al número de emergencias de tu zona.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Blood Pressure Diary & Report",
-  "alternateName": "Mi Presión",
+  "name": "Tensión Arterial: Diario Y PDF",
+  "alternateName": ["Mi Presión", "Blood Pressure Diary & Report"],
   "description": "Diario de presión arterial para tu tensiómetro de casa: dos mediciones por la mañana y por la noche, promedios de 7 días y un PDF para tu médico, todo también en Salud de Apple, sin anuncios ni cuenta.",
   "url": "https://stanislau-malchanau.github.io/pressure/es/",
   "operatingSystem": "iOS 26",

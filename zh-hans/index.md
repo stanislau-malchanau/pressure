@@ -1,13 +1,13 @@
 ---
-title: "Blood Pressure Diary & Report：血压日记"
+title: "血压日记：早晚血压记录与报告（血压日记）"
 description: "配合家用袖带血压计的血压日记：早晚各测两次，7 天平均值，给医生的 PDF 报告，所有记录在 Apple“健康”里也存一份，没有广告，不用注册。"
 lang: zh-Hans
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# Blood Pressure Diary & Report：血压日记
+# 血压日记：早晚血压记录与报告
 
-**Blood Pressure Diary & Report（在主屏幕上显示为“血压日记”）是一本配合家用血压计使用的血压日记：按医生的要求早上测两次、晚上测两次，算出平均值，生成给医生的 PDF，每次测量在 Apple“健康”里也存一份；没有广告，不用注册，没有吓人的标签，而且每次测量都会让一只有趣的长颈鹿的世界长大一点。它不能测血压：你用自己的袖带血压计测量，日记负责保存数字。你可以手动输入，可以用相机对准血压计屏幕，也可以让血压计的 App 通过 Apple“健康”传来。没有网络也能用。为 iPhone 打造，包括 iPhone Duo。下载免费，日记需要订阅后使用。**
+**血压日记：早晚血压记录与报告（在主屏幕上显示为“血压日记”）是一本配合家用血压计使用的血压日记：按医生的要求早上测两次、晚上测两次，算出平均值，生成给医生的 PDF，每次测量在 Apple“健康”里也存一份；没有广告，不用注册，没有吓人的标签，而且每次测量都会让一只有趣的长颈鹿的世界长大一点。它不能测血压：你用自己的袖带血压计测量，日记负责保存数字。你可以手动输入，可以用相机对准血压计屏幕，也可以让血压计的 App 通过 Apple“健康”传来。没有网络也能用。为 iPhone 打造，包括 iPhone Duo。下载免费，日记需要订阅后使用。**
 
 App 正在准备上架 App Store。
 
@@ -67,8 +67,8 @@ App 正在准备上架 App Store。
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Blood Pressure Diary & Report",
-  "alternateName": "血压日记",
+  "name": "血压日记：早晚血压记录与报告",
+  "alternateName": ["血压日记", "Blood Pressure Diary & Report"],
   "description": "配合家用袖带血压计的血压日记：早晚各测两次，7 天平均值，给医生的 PDF 报告，所有记录在 Apple“健康”里也存一份，没有广告，不用注册。",
   "url": "https://stanislau-malchanau.github.io/pressure/zh-hans/",
   "operatingSystem": "iOS 26",
